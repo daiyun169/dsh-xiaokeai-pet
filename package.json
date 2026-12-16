@@ -1,0 +1,26 @@
+{
+  "name": "dsh-xiaokeai-pet",
+  "version": "1.0.0",
+  "description": "小可爱 · DeepSeek Harness 窗口内的独角兽桌宠",
+  "type": "module",
+  "main": "./host.js",
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./assets/*": "./assets/*",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": ["host.js", "client.js", "assets", "cordis.patch.yml", "README.md"],
+  "engines": { "node": ">=24.9.0" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-session-status"
+      ]
+    }
+  }
+}
