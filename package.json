@@ -1,17 +1,36 @@
 {
   "name": "dsh-xiaokeai-pet",
-  "version": "1.0.0",
-  "description": "小可爱 · DeepSeek Harness 窗口内的独角兽桌宠",
+  "version": "2.1.1",
+  "icon": "./assets/plugin-icon.svg",
+  "description": "小可爱 · DeepSeek Harness 桌宠与圣诞雪景像素沙盒插件（支持 macOS 原生透明桌面圣诞换装桌宠、6 态鲜活待机、6 位 Q 版像素圣诞伙伴、悬崖掉落降落伞、真实积雪与 4 涂装铲雪车及全屏圣诞老人飞跃）",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daiyun169/dsh-xiaokeai-pet.git"
+  },
+  "homepage": "https://github.com/daiyun169/dsh-xiaokeai-pet#readme",
   "type": "module",
+  "scripts": {
+    "build": "node scripts/build-client.mjs"
+  },
   "main": "./host.js",
   "exports": {
     ".": "./host.js",
     "./client": "./client.js",
+    "./icon": "./assets/plugin-icon.svg",
     "./assets/*": "./assets/*",
+    "./native/*": "./native/*",
     "./cordis.patch.yml": "./cordis.patch.yml",
     "./package.json": "./package.json"
   },
-  "files": ["host.js", "client.js", "assets", "cordis.patch.yml", "README.md"],
+  "files": [
+    "host.js",
+    "client.js",
+    "assets",
+    "native/macos/XiaokeaiDesktopPet.swift",
+    "native/macos/xiaokeai-desktop-pet",
+    "cordis.patch.yml",
+    "README.md"
+  ],
   "engines": { "node": ">=24.9.0" },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
@@ -19,7 +38,8 @@
       "platform": "web",
       "inject": [
         "@deepseek-ai/dsh-api-session-controller",
-        "@deepseek-ai/dsh-client-ui-session-status"
+        "@deepseek-ai/dsh-client-ui-session-status",
+        "@deepseek-ai/dsh-client-ui-slots"
       ]
     }
   }

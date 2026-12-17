@@ -1,0 +1,245 @@
+{
+  "pack_name": "Antigravity Chat Window - Christmas Easter Egg Pixel Assets",
+  "total_assets": 34,
+  "format": "PNG (Transparent RGBA)",
+  "assets": [
+    {
+      "category": "01_character_unicorn_kid",
+      "file": "01_character_unicorn_kid/unicorn_kid_wave.png",
+      "width": 220,
+      "height": 365,
+      "description": "小可爱圣诞挥手待机"
+    },
+    {
+      "category": "01_character_unicorn_kid",
+      "file": "01_character_unicorn_kid/unicorn_kid_push_snowball.png",
+      "width": 304,
+      "height": 337,
+      "description": "小可爱推大雪球"
+    },
+    {
+      "category": "01_character_unicorn_kid",
+      "file": "01_character_unicorn_kid/unicorn_kid_build_snowman.png",
+      "width": 251,
+      "height": 337,
+      "description": "小可爱堆雪人"
+    },
+    {
+      "category": "01_character_unicorn_kid",
+      "file": "01_character_unicorn_kid/unicorn_kid_cheer_snow.png",
+      "width": 254,
+      "height": 381,
+      "description": "小可爱举手欢呼接雪花"
+    },
+    {
+      "category": "01_character_unicorn_kid",
+      "file": "01_character_unicorn_kid/unicorn_kid_jump_celebrate.png",
+      "width": 249,
+      "height": 372,
+      "description": "小可爱跳跃庆祝彩带"
+    },
+    {
+      "category": "01_character_unicorn_kid",
+      "file": "01_character_unicorn_kid/unicorn_kid_snowplow.png",
+      "width": 338,
+      "height": 351,
+      "description": "小可爱驾驶迷你铲雪车"
+    },
+    {
+      "category": "02_vehicles_and_santa",
+      "file": "02_vehicles_and_santa/santa_reindeer_sleigh.png",
+      "width": 571,
+      "height": 315,
+      "description": "圣诞老人与驯鹿雪橇"
+    },
+    {
+      "category": "02_vehicles_and_santa",
+      "file": "02_vehicles_and_santa/santa_stuck_chimney.png",
+      "width": 350,
+      "height": 299,
+      "description": "圣诞老人卡在烟囱里与礼物袋"
+    },
+    {
+      "category": "02_vehicles_and_santa",
+      "file": "02_vehicles_and_santa/yellow_snowplow_truck.png",
+      "width": 389,
+      "height": 277,
+      "description": "Q版黄色铲雪车"
+    },
+    {
+      "category": "02_vehicles_and_santa",
+      "file": "02_vehicles_and_santa/gift_sleigh.png",
+      "width": 317,
+      "height": 230,
+      "description": "满载礼物的雪橇"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/snowman_green_hat.png",
+      "width": 242,
+      "height": 354,
+      "description": "绿帽红围巾雪人"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/snowman_red_hat_star.png",
+      "width": 268,
+      "height": 343,
+      "description": "圣诞帽手捧星星雪人"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/snowman_blank_3ball.png",
+      "width": 158,
+      "height": 297,
+      "description": "基础三球白雪人"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/big_snowball.png",
+      "width": 242,
+      "height": 167,
+      "description": "滚动大雪球"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/snowball_pile_shovel.png",
+      "width": 265,
+      "height": 217,
+      "description": "雪球堆与小铁铲"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/christmas_tree_gifts.png",
+      "width": 299,
+      "height": 454,
+      "description": "发光圣诞树与礼物盒"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/candy_cane_lamppost.png",
+      "width": 185,
+      "height": 433,
+      "description": "拐杖糖圣诞路灯"
+    },
+    {
+      "category": "03_props_and_snowmen",
+      "file": "03_props_and_snowmen/merry_xmas_sign.png",
+      "width": 176,
+      "height": 226,
+      "description": "Merry Xmas木牌"
+    },
+    {
+      "category": "04_snowdrift_tiles",
+      "file": "04_snowdrift_tiles/snowdrift_wave_long.png",
+      "width": 1118,
+      "height": 81,
+      "description": "长条波浪积雪边缘"
+    },
+    {
+      "category": "04_snowdrift_tiles",
+      "file": "04_snowdrift_tiles/snowdrift_footprints.png",
+      "width": 543,
+      "height": 104,
+      "description": "带小脚印积雪贴图"
+    },
+    {
+      "category": "04_snowdrift_tiles",
+      "file": "04_snowdrift_tiles/snowdrift_tire_tracks.png",
+      "width": 540,
+      "height": 95,
+      "description": "带铲雪车履带压痕积雪"
+    },
+    {
+      "category": "04_snowdrift_tiles",
+      "file": "04_snowdrift_tiles/snowdrift_cleared_path.png",
+      "width": 540,
+      "height": 103,
+      "description": "铲雪后开路积雪段"
+    },
+    {
+      "category": "04_snowdrift_tiles",
+      "file": "04_snowdrift_tiles/snowdrift_cleared_tracks.png",
+      "width": 540,
+      "height": 112,
+      "description": "铲雪开路与车辙积雪段"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/gift_box_red.png",
+      "width": 147,
+      "height": 147,
+      "description": "红色大礼物盒"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/gift_box_green.png",
+      "width": 145,
+      "height": 121,
+      "description": "绿色礼物盒"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/gift_box_gold.png",
+      "width": 114,
+      "height": 118,
+      "description": "金色小礼物盒"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/christmas_stocking.png",
+      "width": 76,
+      "height": 127,
+      "description": "圣诞袜"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/gingerbread_man.png",
+      "width": 100,
+      "height": 127,
+      "description": "姜饼人"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/holly_berries.png",
+      "width": 108,
+      "height": 98,
+      "description": "冬青叶与浆果"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/golden_star.png",
+      "width": 96,
+      "height": 95,
+      "description": "金色五角星粒子"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/pixel_snowflake.png",
+      "width": 84,
+      "height": 97,
+      "description": "像素雪花粒子"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/snow_footprints.png",
+      "width": 102,
+      "height": 99,
+      "description": "浅蓝像素小脚印"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/jingle_bell.png",
+      "width": 98,
+      "height": 107,
+      "description": "圣诞蝴蝶结铃铛"
+    },
+    {
+      "category": "05_decorations_and_particles",
+      "file": "05_decorations_and_particles/hot_cocoa_mug.png",
+      "width": 95,
+      "height": 117,
+      "description": "热可可马克杯"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="8" x2="112" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#174C5E"/>
+      <stop offset="55%" stop-color="#227988"/>
+      <stop offset="100%" stop-color="#35A7A0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="64" cy="54" r="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horn" x1="64" y1="14" x2="64" y2="41" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFF2A6"/>
+      <stop offset="55%" stop-color="#F7C948"/>
+      <stop offset="100%" stop-color="#E09A1F"/>
+    </linearGradient>
+    <linearGradient id="hood" x1="64" y1="30" x2="64" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#43CFC2"/>
+      <stop offset="100%" stop-color="#1E9E95"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="64" y1="45" x2="64" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB6CE"/>
+      <stop offset="100%" stop-color="#F48FB1"/>
+    </linearGradient>
+    <linearGradient id="scarf" x1="36" y1="98" x2="92" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E53945"/>
+      <stop offset="100%" stop-color="#C62833"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Winter App Icon Canvas -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+
+  <!-- Subtle snow & sparkle dots -->
+  <circle cx="24" cy="28" r="3" fill="#FFFFFF" opacity="0.72"/>
+  <circle cx="104" cy="30" r="2.5" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="20" cy="76" r="2" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="108" cy="72" r="2.8" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M98 18 L99.6 22.4 L104 24 L99.6 25.6 L98 30 L96.4 25.6 L92 24 L96.4 22.4 Z" fill="#FFE680" opacity="0.9"/>
+
+  <!-- Soft snow hill bottom -->
+  <path d="M4 102 C30 92 52 96 74 100 C94 103 110 96 124 98 L124 102 C124 114 114 124 102 124 L26 124 C14 124 4 114 4 102 Z" fill="#EAF6FF" opacity="0.22"/>
+
+  <!-- Unicorn Hood Ears -->
+  <path d="M31 49 C25 32 31 24 44 33 L49 44 Z" fill="url(#hood)" stroke="#14565A" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M35 45 C32 36 35 32 42 36 L44 43 Z" fill="#FFA6C1"/>
+  <path d="M97 49 C103 32 97 24 84 33 L79 44 Z" fill="url(#hood)" stroke="#14565A" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M93 45 C96 36 93 32 86 36 L84 43 Z" fill="#FFA6C1"/>
+
+  <!-- Unicorn Hood Main Shape -->
+  <path d="M27 72 C27 46 42 34 64 34 C86 34 101 46 101 72 C101 94 86 108 64 108 C42 108 27 94 27 72 Z" fill="url(#hood)" stroke="#14565A" stroke-width="3.5"/>
+
+  <!-- Cute yellow spots on hood -->
+  <ellipse cx="47" cy="43" rx="4.2" ry="2.6" transform="rotate(-14 47 43)" fill="#FFE066"/>
+  <ellipse cx="81" cy="43" rx="4.2" ry="2.6" transform="rotate(14 81 43)" fill="#FFE066"/>
+
+  <!-- Golden Unicorn Horn + Tiny Christmas Bell -->
+  <path d="M64 14 L55 38 C59 41 69 41 73 38 Z" fill="url(#horn)" stroke="#7A4B0A" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M59 27 Q64 29 69 27" stroke="#B87412" stroke-width="2" stroke-linecap="round"/>
+  <path d="M57 33 Q64 35.5 71 33" stroke="#B87412" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="74" cy="27" r="6" fill="#FFD447" stroke="#7A4B0A" stroke-width="2.2"/>
+  <circle cx="75.5" cy="28.5" r="1.5" fill="#7A4B0A"/>
+
+  <!-- Face -->
+  <ellipse cx="64" cy="74" rx="26.5" ry="23.5" fill="#FFE6D6" stroke="#14565A" stroke-width="2.6"/>
+
+  <!-- Pink Bangs -->
+  <path d="M38 68 C39 52 50 47 64 47 C78 47 89 52 90 68 C85 62 80 61 76 66 C72 60 66 59 61 65 C55 59 48 61 44 66 C42 64 40 65 38 68 Z" fill="url(#hair)" stroke="#A34869" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Sparkling Eyes -->
+  <circle cx="52.5" cy="74.5" r="5.2" fill="#4A251B"/>
+  <circle cx="50.8" cy="72.6" r="2" fill="#FFFFFF"/>
+  <circle cx="54.3" cy="76.2" r="1" fill="#FFFFFF" opacity="0.8"/>
+
+  <circle cx="75.5" cy="74.5" r="5.2" fill="#4A251B"/>
+  <circle cx="73.8" cy="72.6" r="2" fill="#FFFFFF"/>
+  <circle cx="77.3" cy="76.2" r="1" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Rosy Cheeks -->
+  <ellipse cx="44" cy="81" rx="4.5" ry="2.6" fill="#FF9EB5" opacity="0.7"/>
+  <ellipse cx="84" cy="81" rx="4.5" ry="2.6" fill="#FF9EB5" opacity="0.7"/>
+
+  <!-- Happy Smile -->
+  <path d="M58.5 82.5 C60 88.5 68 88.5 69.5 82.5 Z" fill="#D95D6D" stroke="#5A2825" stroke-width="1.8" stroke-linejoin="round"/>
+
+  <!-- Festive Red & White Striped Christmas Scarf -->
+  <rect x="37" y="96" width="54" height="14" rx="7" fill="url(#scarf)" stroke="#7E161E" stroke-width="2.4"/>
+  <rect x="47" y="97.2" width="6.5" height="11.6" rx="1.5" fill="#FFF7F7"/>
+  <rect x="61" y="97.2" width="6.5" height="11.6" rx="1.5" fill="#FFF7F7"/>
+  <rect x="75" y="97.2" width="6.5" height="11.6" rx="1.5" fill="#FFF7F7"/>
+  <!-- Scarf tail -->
+  <path d="M74 106 L86 106 L88 119 C88 120.5 86.5 121 85 121 L75 121 C73.5 121 73 120 73 118.5 Z" fill="url(#scarf)" stroke="#7E161E" stroke-width="2.2" stroke-linejoin="round"/>
+  <rect x="74.8" y="112" width="11.4" height="4.2" fill="#FFF7F7"/>
+</svg>
