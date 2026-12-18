@@ -1,4 +1,4 @@
-import { spawn, spawnSync } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -8,7 +8,6 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ASSETS_DIR = path.join(__dirname, 'assets');
 const NATIVE_DIR = path.join(__dirname, 'native', 'macos');
-const NATIVE_SWIFT = path.join(NATIVE_DIR, 'XiaokeaiDesktopPet.swift');
 const NATIVE_BIN = path.join(NATIVE_DIR, 'xiaokeai-desktop-pet');
 
 export const name = 'xiaokeai-pet';
@@ -188,25 +187,10 @@ class MacOSNativePetManager {
     this.lastStatus = 'idle';
     this.transientForSanta = false;
     this.santaStopTimer = null;
-    this.compiledChecked = false;
   }
 
   isSupported() {
-    if (process.platform !== 'darwin') return false;
-    if (existsSync(NATIVE_BIN)) return true;
-    if (!this.compiledChecked && existsSync(NATIVE_SWIFT)) {
-      this.compiledChecked = true;
-      const res = spawnSync('swiftc', [
-        '-O', '-framework', 'AppKit', '-framework', 'Foundation',
-        NATIVE_SWIFT, '-o', NATIVE_BIN,
-      ], { timeout: 60_000 });
-      if (res.status === 0 && existsSync(NATIVE_BIN)) {
-        this.lastError = null;
-        return true;
-      }
-      this.lastError = (res.stderr?.toString('utf8') || 'Failed to compile macOS native pet helper').trim();
-    }
-    return existsSync(NATIVE_BIN);
+    return process.platform === 'darwin' && existsSync(NATIVE_BIN);
   }
 
   isRunning() {
@@ -456,8 +440,8 @@ export function apply(ctx) {
       kind: 'prefix',
       path: '/api/xiaokeai-pet',
       handler: async (req, res) => {
-        const url = new URL(req.url || '/', 'http://127.0.0.1');
-        const subPath = url.pathname.replace(/^\/api\/xiaokeai-pet\/?/, '');
+        const pathname = (req.url || '/').split('?')[0];
+        const subPath = pathname.replace(/^\/api\/xiaokeai-pet\/?/, '');
         const method = (req.method || 'GET').toUpperCase();
 
         if (method === 'GET' && (subPath === '' || subPath === 'state')) {
