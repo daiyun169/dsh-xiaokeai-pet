@@ -226,9 +226,10 @@
 
           if (t <= 1 && sleighImg) {
             const pos = sleighPos(t);
-            const drawW = Math.min(280, Math.max(190, W * 0.2));
+            const drawW = Math.min(310, Math.max(215, W * 0.22));
             const drawH = drawW * (sleighImg.height / sleighImg.width);
             ctx.save();
+            ctx.imageSmoothingEnabled = true;
             ctx.translate(pos.x, pos.y);
             ctx.rotate(pos.angle);
             if (!ltr) ctx.scale(-1, 1);

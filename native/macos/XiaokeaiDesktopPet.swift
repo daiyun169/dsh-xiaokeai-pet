@@ -567,7 +567,7 @@ final class PetView: NSView {
     override func rightMouseDown(with event: NSEvent) {
         let menu = NSMenu(title: "小可爱桌宠")
 
-        let santaItem = NSMenuItem(title: "🎅 召唤圣诞老人雪橇飞跃", action: #selector(menuSanta), keyEquivalent: "")
+        let santaItem = NSMenuItem(title: "🎅 召唤圣诞小可爱雪橇飞跃", action: #selector(menuSanta), keyEquivalent: "")
         santaItem.target = self
         menu.addItem(santaItem)
 
@@ -649,7 +649,8 @@ final class SantaOverlayView: NSView {
 
     init(assetsDir: String, frame: NSRect) {
         let base = (assetsDir as NSString).appendingPathComponent("christmas")
-        self.sleighImg = loadCGImage(at: (base as NSString).appendingPathComponent("02_vehicles_and_santa/santa_reindeer_sleigh.png"))
+        self.sleighImg = loadCGImage(at: (base as NSString).appendingPathComponent("v21/xiaokeai/xiaokeai_santa_sleigh.png"))
+            ?? loadCGImage(at: (base as NSString).appendingPathComponent("02_vehicles_and_santa/santa_reindeer_sleigh.png"))
         self.starImg = loadCGImage(at: (base as NSString).appendingPathComponent("05_decorations_and_particles/golden_star.png"))
         self.snowImg = loadCGImage(at: (base as NSString).appendingPathComponent("05_decorations_and_particles/pixel_snowflake.png"))
         let gPaths = [
@@ -856,14 +857,15 @@ final class SantaOverlayView: NSView {
             ctx.restoreGState()
         }
 
-        // Draw Santa sleigh
+        // Draw Santa Xiaokeai sleigh
         let t = elapsed / duration
         if t <= 1.0, let sleigh = sleighImg {
             let pos = sleighPos(t: t)
-            let drawW: CGFloat = min(300, max(210, bounds.width * 0.19))
+            let drawW: CGFloat = min(330, max(230, bounds.width * 0.21))
             let drawH: CGFloat = drawW * (CGFloat(sleigh.height) / CGFloat(sleigh.width))
 
             ctx.saveGState()
+            ctx.interpolationQuality = .high
             ctx.translateBy(x: pos.x, y: pos.y)
             ctx.rotate(by: pos.angle)
             if !ltr {

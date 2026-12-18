@@ -18,8 +18,8 @@
       uJump: XMAS_BASE + '/01_character_unicorn_kid/unicorn_kid_jump_celebrate.png',
       uSnowplow: XMAS_BASE + '/01_character_unicorn_kid/unicorn_kid_snowplow.png',
 
-      // 02 Vehicles & Santa
-      santaSleigh: XMAS_BASE + '/02_vehicles_and_santa/santa_reindeer_sleigh.png',
+      // 02 Vehicles & Santa (v2.1.2: Santa Xiaokeai riding reindeer sleigh!)
+      santaSleigh: V21_BASE + '/xiaokeai/xiaokeai_santa_sleigh.png',
       santaChimney: XMAS_BASE + '/02_vehicles_and_santa/santa_stuck_chimney.png',
       yellowPlow: XMAS_BASE + '/02_vehicles_and_santa/yellow_snowplow_truck.png',
       giftSleigh: XMAS_BASE + '/02_vehicles_and_santa/gift_sleigh.png',
@@ -138,7 +138,7 @@
     const WISHES = [
       '🎄 圣诞快乐！愿你的代码一次通过、零 Bug！',
       '🎁 叮咚！小可爱送你一杯热腾腾的圣诞热可可 ☕',
-      '✨ 圣诞老人说：今天也要开心写代码呀！',
+      '✨ 圣诞小可爱说：今天也要开心写代码呀！',
       '❄️ 下雪啦！和独角兽小可爱还有 6 位小伙伴打雪仗吧！',
       '🦌 驯鹿快递已签收：好运 +100%，灵感 +100%！',
     ];

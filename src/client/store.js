@@ -111,7 +111,7 @@
 
       async function triggerSanta(direction = 'auto') {
         if (isReducedMotion(state.config)) {
-          showToast('🎅 圣诞老人祝你圣诞快乐！（当前已开启减少动态效果）');
+          showToast('🎅 圣诞小可爱祝你圣诞快乐！（当前已开启减少动态效果）');
           return;
         }
         let nativeTriggered = false;
@@ -132,7 +132,7 @@
         // Also drop 2–3 festive gifts into the composer stage for buddies to chase!
         setTimeout(() => emitEvent('drop_stage_gifts', { count: 2 }), 1800);
         if (nativeTriggered) {
-          showToast('🎅 圣诞老人已驾驯鹿雪橇飞跃 macOS 全屏！', 2800);
+          showToast('🎅 圣诞小可爱已驾驯鹿雪橇飞跃 macOS 全屏！', 2800);
         } else {
           emitEvent('in_window_santa', { direction });
         }

@@ -28,8 +28,8 @@ window.__ModuleLoader__.load({
       uJump: XMAS_BASE + '/01_character_unicorn_kid/unicorn_kid_jump_celebrate.png',
       uSnowplow: XMAS_BASE + '/01_character_unicorn_kid/unicorn_kid_snowplow.png',
 
-      // 02 Vehicles & Santa
-      santaSleigh: XMAS_BASE + '/02_vehicles_and_santa/santa_reindeer_sleigh.png',
+      // 02 Vehicles & Santa (v2.1.2: Santa Xiaokeai riding reindeer sleigh!)
+      santaSleigh: V21_BASE + '/xiaokeai/xiaokeai_santa_sleigh.png',
       santaChimney: XMAS_BASE + '/02_vehicles_and_santa/santa_stuck_chimney.png',
       yellowPlow: XMAS_BASE + '/02_vehicles_and_santa/yellow_snowplow_truck.png',
       giftSleigh: XMAS_BASE + '/02_vehicles_and_santa/gift_sleigh.png',
@@ -148,7 +148,7 @@ window.__ModuleLoader__.load({
     const WISHES = [
       '🎄 圣诞快乐！愿你的代码一次通过、零 Bug！',
       '🎁 叮咚！小可爱送你一杯热腾腾的圣诞热可可 ☕',
-      '✨ 圣诞老人说：今天也要开心写代码呀！',
+      '✨ 圣诞小可爱说：今天也要开心写代码呀！',
       '❄️ 下雪啦！和独角兽小可爱还有 6 位小伙伴打雪仗吧！',
       '🦌 驯鹿快递已签收：好运 +100%，灵感 +100%！',
     ];
@@ -937,7 +937,7 @@ window.__ModuleLoader__.load({
 
       async function triggerSanta(direction = 'auto') {
         if (isReducedMotion(state.config)) {
-          showToast('🎅 圣诞老人祝你圣诞快乐！（当前已开启减少动态效果）');
+          showToast('🎅 圣诞小可爱祝你圣诞快乐！（当前已开启减少动态效果）');
           return;
         }
         let nativeTriggered = false;
@@ -958,7 +958,7 @@ window.__ModuleLoader__.load({
         // Also drop 2–3 festive gifts into the composer stage for buddies to chase!
         setTimeout(() => emitEvent('drop_stage_gifts', { count: 2 }), 1800);
         if (nativeTriggered) {
-          showToast('🎅 圣诞老人已驾驯鹿雪橇飞跃 macOS 全屏！', 2800);
+          showToast('🎅 圣诞小可爱已驾驯鹿雪橇飞跃 macOS 全屏！', 2800);
         } else {
           emitEvent('in_window_santa', { direction });
         }
@@ -2146,7 +2146,7 @@ window.__ModuleLoader__.load({
             if (Math.random() < 0.55) this.dropStageGifts(1);
           } else if (ent.type === 'bell') {
             ent.jellyT = 0.45;
-            this.addBubble(ent.x, ent.y - 36, '🔔 召唤圣诞老人!');
+            this.addBubble(ent.x, ent.y - 36, '🔔 召唤圣诞小可爱雪橇!');
             if (this.cb.onSummonSanta) this.cb.onSummonSanta();
           } else if (ent.type === 'snowman') {
             ent.jellyT = 0.45;
@@ -3496,9 +3496,10 @@ window.__ModuleLoader__.load({
 
           if (t <= 1 && sleighImg) {
             const pos = sleighPos(t);
-            const drawW = Math.min(280, Math.max(190, W * 0.2));
+            const drawW = Math.min(310, Math.max(215, W * 0.22));
             const drawH = drawW * (sleighImg.height / sleighImg.width);
             ctx.save();
+            ctx.imageSmoothingEnabled = true;
             ctx.translate(pos.x, pos.y);
             ctx.rotate(pos.angle);
             if (!ltr) ctx.scale(-1, 1);
@@ -4080,7 +4081,7 @@ window.__ModuleLoader__.load({
 
         const items = [
           {
-            label: '🎅 召唤圣诞老人雪橇飞跃',
+            label: '🎅 召唤圣诞小可爱雪橇飞跃',
             action: () => store.triggerSanta('auto'),
           },
           {
@@ -4326,7 +4327,7 @@ window.__ModuleLoader__.load({
                 type: 'button',
                 className: 'xka-btn xka-btn-primary',
                 onClick: () => store.triggerSanta('auto'),
-              }, '🎅 试飞圣诞老人'),
+              }, '🎅 试飞圣诞小可爱雪橇'),
               h('button', {
                 type: 'button',
                 className: 'xka-btn',
@@ -4465,7 +4466,7 @@ window.__ModuleLoader__.load({
             { className: 'xka-card' },
             h(SettingRow, {
               label: '圣诞节主题总控',
-              desc: '控制对话框雪景沙盒、主桌宠圣诞换装与圣诞老人全屏彩蛋的开启策略。',
+              desc: '控制对话框雪景沙盒、主桌宠圣诞换装与圣诞小可爱雪橇全屏彩蛋的开启策略。',
               badge: xmasActive ? '已激活 🎄' : '已关闭',
               badgeType: xmasActive ? 'ok' : undefined,
               control: h(Segmented, {
@@ -4653,15 +4654,15 @@ window.__ModuleLoader__.load({
         h(
           'section',
           null,
-          h('h4', { className: 'xka-group-title' }, '全屏圣诞老人雪橇彩蛋'),
+          h('h4', { className: 'xka-group-title' }, '全屏圣诞小可爱雪橇彩蛋'),
           h(
             'div',
             { className: 'xka-card' },
             h(SettingRow, {
-              label: '启用圣诞老人雪橇飞跃',
-              desc: '圣诞老人驾驯鹿雪橇划过屏幕，洒落金色星尘并在雪景中空投可拆礼物盒。',
+              label: '启用圣诞小可爱雪橇飞跃',
+              desc: '穿着圣诞老人装扮的小可爱驾驯鹿雪橇划过屏幕，洒落金色星尘并在雪景中空投可拆礼物盒。',
               control: h(Toggle, {
-                label: '启用圣诞老人雪橇飞跃',
+                label: '启用圣诞小可爱雪橇飞跃',
                 checked: cfg.santaEnabled,
                 onChange: (v) => set({ santaEnabled: v }),
               }),
@@ -4696,7 +4697,7 @@ window.__ModuleLoader__.load({
             h(SettingRow, {
               label: 'macOS 原生跨整个显示器全屏飞跃',
               desc: snap.nativeSupported
-                ? '开启后圣诞老人将通过原生透明穿透层飞跃整个 macOS 屏幕；关闭则在 DSH 窗口内飞跃（可点击接礼物）。'
+                ? '开启后圣诞小可爱将通过原生透明穿透层驾雪橇飞跃整个 macOS 屏幕；关闭则在 DSH 窗口内飞跃（可点击接礼物）。'
                 : '非 macOS 环境将自动在 DSH 窗口内播放全屏雪橇飞跃（支持点击礼物拆祝福）。',
               control: h(Toggle, {
                 label: 'macOS 原生跨整个显示器全屏飞跃',

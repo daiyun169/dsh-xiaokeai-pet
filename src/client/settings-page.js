@@ -158,7 +158,7 @@
                 type: 'button',
                 className: 'xka-btn xka-btn-primary',
                 onClick: () => store.triggerSanta('auto'),
-              }, '🎅 试飞圣诞老人'),
+              }, '🎅 试飞圣诞小可爱雪橇'),
               h('button', {
                 type: 'button',
                 className: 'xka-btn',
@@ -297,7 +297,7 @@
             { className: 'xka-card' },
             h(SettingRow, {
               label: '圣诞节主题总控',
-              desc: '控制对话框雪景沙盒、主桌宠圣诞换装与圣诞老人全屏彩蛋的开启策略。',
+              desc: '控制对话框雪景沙盒、主桌宠圣诞换装与圣诞小可爱雪橇全屏彩蛋的开启策略。',
               badge: xmasActive ? '已激活 🎄' : '已关闭',
               badgeType: xmasActive ? 'ok' : undefined,
               control: h(Segmented, {
@@ -485,15 +485,15 @@
         h(
           'section',
           null,
-          h('h4', { className: 'xka-group-title' }, '全屏圣诞老人雪橇彩蛋'),
+          h('h4', { className: 'xka-group-title' }, '全屏圣诞小可爱雪橇彩蛋'),
           h(
             'div',
             { className: 'xka-card' },
             h(SettingRow, {
-              label: '启用圣诞老人雪橇飞跃',
-              desc: '圣诞老人驾驯鹿雪橇划过屏幕，洒落金色星尘并在雪景中空投可拆礼物盒。',
+              label: '启用圣诞小可爱雪橇飞跃',
+              desc: '穿着圣诞老人装扮的小可爱驾驯鹿雪橇划过屏幕，洒落金色星尘并在雪景中空投可拆礼物盒。',
               control: h(Toggle, {
-                label: '启用圣诞老人雪橇飞跃',
+                label: '启用圣诞小可爱雪橇飞跃',
                 checked: cfg.santaEnabled,
                 onChange: (v) => set({ santaEnabled: v }),
               }),
@@ -528,7 +528,7 @@
             h(SettingRow, {
               label: 'macOS 原生跨整个显示器全屏飞跃',
               desc: snap.nativeSupported
-                ? '开启后圣诞老人将通过原生透明穿透层飞跃整个 macOS 屏幕；关闭则在 DSH 窗口内飞跃（可点击接礼物）。'
+                ? '开启后圣诞小可爱将通过原生透明穿透层驾雪橇飞跃整个 macOS 屏幕；关闭则在 DSH 窗口内飞跃（可点击接礼物）。'
                 : '非 macOS 环境将自动在 DSH 窗口内播放全屏雪橇飞跃（支持点击礼物拆祝福）。',
               control: h(Toggle, {
                 label: 'macOS 原生跨整个显示器全屏飞跃',

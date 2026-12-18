@@ -681,7 +681,7 @@
             if (Math.random() < 0.55) this.dropStageGifts(1);
           } else if (ent.type === 'bell') {
             ent.jellyT = 0.45;
-            this.addBubble(ent.x, ent.y - 36, '🔔 召唤圣诞老人!');
+            this.addBubble(ent.x, ent.y - 36, '🔔 召唤圣诞小可爱雪橇!');
             if (this.cb.onSummonSanta) this.cb.onSummonSanta();
           } else if (ent.type === 'snowman') {
             ent.jellyT = 0.45;

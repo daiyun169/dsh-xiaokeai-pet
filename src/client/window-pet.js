@@ -506,7 +506,7 @@
 
         const items = [
           {
-            label: '🎅 召唤圣诞老人雪橇飞跃',
+            label: '🎅 召唤圣诞小可爱雪橇飞跃',
             action: () => store.triggerSanta('auto'),
           },
           {
