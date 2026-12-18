@@ -1,6 +1,6 @@
-# 小可爱 · DeepSeek Harness 桌宠 v2.1.2（圣诞像素沙盒版）
+# 小可爱 · DeepSeek Harness 桌宠 v2.1.3（圣诞像素沙盒版）
 
-把粉色刘海、穿青绿色独角兽连体服的「小可爱」带到 DeepSeek Harness 窗口与 macOS 桌面。v2.1.2 提供完整的 **Q 版像素风圣诞互动沙盒**：包含 **6 位 Q 版像素圣诞伙伴**、**可移动物理圣诞道具**、**对话框两侧悬崖掉落与降落伞**、**随落雪时间与尺寸累积的像素积雪**、**4 款涂装车头小可爱铲雪车自动清雪**、**6 态鲜活待机动画**、**独立主桌宠节日专属换装**，以及**换上圣诞老人大衣与圣诞帽的小可爱驾驯鹿雪橇全屏飞跃**。
+把粉色刘海、穿青绿色独角兽连体服的「小可爱」带到 DeepSeek Harness 窗口与 macOS 桌面。v2.1.3 提供完整的 **Q 版像素风圣诞互动沙盒**：包含 **6 位 Q 版像素圣诞伙伴**、**可移动物理圣诞道具**、**对话框两侧悬崖掉落与降落伞**、**随落雪时间与尺寸累积的像素积雪**、**4 款涂装车头小可爱铲雪车自动清雪**、**6 态鲜活待机动画**、**独立主桌宠节日专属换装**，以及**换上圣诞老人大衣与圣诞帽的小可爱驾驯鹿雪橇全屏飞跃**。
 
 ## 核心功能
 
@@ -31,7 +31,9 @@
 在 DeepSeek Harness 桌面版「设置 → 插件 → 添加插件」中，或使用 CLI 安装：
 
 ```sh
-dsh plugin add https://github.com/daiyun169/dsh-xiaokeai-pet/releases/download/v2.1.2/dsh-xiaokeai-pet-2.1.2.tgz
+dsh plugin add dsh-xiaokeai-pet
+# 或直接通过 GitHub Release 安装：
+dsh plugin add https://github.com/daiyun169/dsh-xiaokeai-pet/releases/download/v2.1.3/dsh-xiaokeai-pet-2.1.3.tgz
 ```
 
 ## 开发与打包

@@ -1,6 +1,6 @@
 {
   "name": "dsh-xiaokeai-pet",
-  "version": "2.1.2",
+  "version": "2.1.3",
   "icon": "./assets/plugin-icon.svg",
   "description": "小可爱 · DeepSeek Harness 桌宠与圣诞雪景像素沙盒插件（支持 macOS 原生透明桌面圣诞换装桌宠、6 态鲜活待机、6 位 Q 版像素圣诞伙伴、悬崖掉落降落伞、真实积雪与 4 涂装铲雪车及全屏圣诞小可爱驯鹿雪橇飞跃）",
   "license": "MIT",
