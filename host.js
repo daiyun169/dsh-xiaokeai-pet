@@ -434,12 +434,62 @@ export function apply(ctx) {
     };
   }, 'xiaokeai-pet: native lifecycle');
 
+  // Fail-closed route admission guard across all DSH versions:
+  // - DSH >=0.2.3 / >=0.3.0: `auth: 'required'` enforces host auth and passes `peer`.
+  // - Older DSH (<0.2.3 / fallback): checks `connection.requestRejection` or `connection.admit`.
+  async function checkRouteAdmission(webCtx, req, peer) {
+    if (peer) {
+      if (peer.principal && peer.principal.kind && peer.principal.kind !== 'owner') {
+        return 403;
+      }
+      return null;
+    }
+
+    const conn = (typeof webCtx.get === 'function' ? webCtx.get('connection') : null) || webCtx.connection;
+    if (!conn) return 403;
+
+    if (typeof conn.requestRejection === 'function') {
+      const rejection = await conn.requestRejection(req);
+      return rejection || null;
+    }
+
+    if (typeof conn.admit === 'function') {
+      const protocol = webCtx.webServer?.protocol || (req.socket?.encrypted ? 'https:' : 'http:');
+      const host = req.headers?.host || 'localhost';
+      const url = `${protocol}//${host}${req.url || '/'}`;
+      const admitted = await conn.admit({
+        headers: req.headers || {},
+        method: req.method || 'GET',
+        url,
+        transport: 'http',
+        socket: req.socket,
+      });
+      if (!admitted || admitted.rejection || !admitted.peer) {
+        return admitted?.rejection || 401;
+      }
+      if (admitted.peer.principal && admitted.peer.principal.kind && admitted.peer.principal.kind !== 'owner') {
+        return 403;
+      }
+      return null;
+    }
+
+    return 403;
+  }
+
   // Register authenticated HTTP API on DSH WebServer
   ctx.inject(['webServer'], (webCtx) => {
     webCtx.effect(() => webCtx.webServer.register({
       kind: 'prefix',
       path: '/api/xiaokeai-pet',
-      handler: async (req, res) => {
+      auth: 'required',
+      handler: async (req, res, peer) => {
+        const rejection = await checkRouteAdmission(webCtx, req, peer);
+        if (rejection) {
+          return sendJson(res, rejection, {
+            error: rejection === 401 ? 'Unauthorized' : 'Forbidden',
+          });
+        }
+
         const pathname = (req.url || '/').split('?')[0];
         const subPath = pathname.replace(/^\/api\/xiaokeai-pet\/?/, '');
         const method = (req.method || 'GET').toUpperCase();
